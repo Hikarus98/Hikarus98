@@ -1,63 +1,64 @@
 # Hey, I'm Rishith 👋
 
-### Python • Local AI • Automation • Video Editing
+### Digital Forensics Student • Cybersecurity • Python & AI Automation
 
-I'm a student and technology enthusiast exploring practical AI, automation, and creative tools. I enjoy building personal projects, experimenting with local LLMs, and editing videos.
+I'm a second-year B.Sc. Digital Forensics student at Guru Nanak University (UICSA), working toward graduation in 2028. I'm interested in defensive security, digital evidence, practical AI tools, and research-driven problem solving.
 
-## 🚀 What I'm Building
+## 🛡️ Featured Security Portfolio
 
-- **[ARIA — Local AI Voice Assistant](https://github.com/Hikarus98/shiny-pancake)** *(in progress)*  
-  A Telugu + English voice assistant using Python, Ollama, and Faster-Whisper. Working toward speech recognition, intent handling, and desktop automation.
+[**DFIR & Cybersecurity Portfolio**](https://github.com/Hikarus98/dfir-security-portfolio) contains four AI-assisted, offline Python learning prototypes with documentation, synthetic demo data, and unit tests.
 
-- **ORI — AI Operating System** *(concept / early development)*  
-  Exploring a hybrid AI desktop experience with voice interaction and a futuristic interface.
+| Project | What it demonstrates |
+|---|---|
+| EvidenceSeal | SHA-256/SHA-512 file integrity verification and evidence manifests |
+| LogLens | Event timeline normalization and authentication-log triage |
+| PhishLens | Offline email and attachment metadata analysis |
+| WiFiShield | Owner-provided Wi-Fi configuration review and hardening guidance |
 
-- **Telugu Film Editing Automation** *(in progress)*  
-  Building the database/configuration foundation for a screenplay-aware editing workflow, with future plans for footage analysis and Premiere Pro automation.
+These are educational defensive-security prototypes for authorized use, not certified forensic products.
 
-- **Local LLM Experiments**  
-  Learning and experimenting with Ollama, LM Studio, and open-source AI tooling.
+## 🔬 Research & Leadership
+
+**President, Research & Development Club — UICSA, Guru Nanak University**
+
+- Promoting student-led research, interdisciplinary projects, and collaborative learning.
+- Developing [InnoSphere](https://github.com/Hikarus98/innosphere-website), a web platform for research-club activities, student participation, and research submissions.
+
+## 🚀 Other Projects
+
+- [**ARIA — Local AI Voice Assistant**](https://github.com/Hikarus98/shiny-pancake) *(in progress)*: Telugu and English voice interaction using Python, Ollama, and Faster-Whisper.
+- **ORI — AI Operating System** *(concept / early development)*: exploring AI-assisted desktop experiences and voice interaction.
+- **Telugu Film Editing Automation** *(in progress)*: developing a screenplay-aware editing workflow.
+- **Local LLM Experiments**: exploring Ollama, LM Studio, and open-source AI tooling.
 
 ## 🛠️ Skills & Tools
 
-| Area | Tools / Skills |
+| Area | Skills / Tools |
 |---|---|
-| Programming | Python (Intermediate) |
-| Systems | Linux (Intermediate), Docker (Learning), Selenium (Learning) |
-| Local AI | Ollama, LM Studio, Hugging Face |
-| AI tools | ChatGPT, Gemini, Claude, Copilot, Perplexity |
-| Video editing | Premiere Pro, After Effects, Photoshop |
-
-## 🎬 Video Editing
-
-- Editing since 2020
-- 200+ personal and professional video projects
-- Shorts, web series, dubbing, and post-production
-
-## 🌏 Languages
-
-- Telugu — Fluent
-- English — Fluent
-- Hindi — Good
+| Digital forensics & security | Evidence integrity, log analysis, phishing triage, defensive network security fundamentals |
+| Programming | Python, Git, GitHub |
+| Systems | Linux, Docker (learning), Selenium (learning) |
+| AI & automation | Ollama, LM Studio, Hugging Face, Faster-Whisper |
+| AI data evaluation | Telugu and English text review, transcription review, task-based annotation and validation |
+| Media | Premiere Pro, After Effects, Photoshop |
 
 ## 🎯 Open to Opportunities
 
-I'm actively exploring freelance and task-based opportunities in:
+- Digital forensics and cybersecurity internships in Hyderabad
+- AI data annotation, response evaluation, and Telugu language evaluation
+- Python automation and research-oriented student projects
 
-- Telugu AI data annotation and evaluation
-- AI response rating and fact-checking
-- Telugu-English language evaluation
-- Text, audio, and image labeling
+## 🎬 Creative Background
 
-## 🎯 Interests
+Video editing and post-production since 2020, including short films, web series, dubbing, and creative workflows.
 
-AI data annotation • AI training • AI response evaluation • Telugu language evaluation • Python automation • Local AI
+## 🌏 Languages
 
-*AI annotation and evaluation are areas I'm pursuing; I don't claim professional annotation experience.*
+Telugu (fluent) • English (fluent) • Hindi (good)
 
 ---
 
-📫 **Email:** [msairishith9849@gmail.com](mailto:msairishith9849@gmail.com)  
-🎥 **YouTube:** MBA PRODUCTION
+📫 [msairishith9849@gmail.com](mailto:msairishith9849@gmail.com)  
+🎥 YouTube: MBA PRODUCTION
 
 *Learning by building. Improving every day.*
